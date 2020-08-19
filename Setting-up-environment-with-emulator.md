@@ -8,6 +8,7 @@ Things that will need to be installed.
 
 ### Steps to getting things working ###
 ##Step 1 ##
+
 GitHub Desktop
  - Clone repository
 
