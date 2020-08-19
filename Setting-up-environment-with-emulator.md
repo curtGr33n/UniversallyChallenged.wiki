@@ -19,11 +19,11 @@ run these cmds:
  $ yarn add expo
 
 ### Step 3 ###
-Open android studio
-On android studio splash screen (Close projects) click configure
-Select AVD Manager
-Open an existing Emulator or create a new one.
-Run Emulator (see issues if there is an error)
+Open android studio  
+On android studio splash screen (Close projects) click configure  
+Select AVD Manager  
+Open an existing Emulator or create a new one.  
+Run Emulator (see issues if there is an error)  
 
 ### Step 4 ###
 Open code in chosen IDE.
