@@ -34,7 +34,7 @@ Select Run on Android Emulator after Javascript packages have been installed.
 
 
 ### Issues ###
-#### "VT-x is disabled ####
+#### "VT-x is disabled" ####
 Occurs when trying to run the android emulator in Android Studio.  
  - follow instructions for your device brand
  - https://2nwiki.2n.cz/pages/viewpage.action?pageId=75202968#:~:text=Press%20F2%20key%20at%20startup,changes%20and%20Reboot%20into%20Windows.
