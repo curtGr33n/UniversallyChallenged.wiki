@@ -5,7 +5,6 @@ Things that will need to be installed.
  - Android or iOS emulator (Android studio AVD and SDK installed) - https://developer.android.com/studio
  - Node.js installed - https://nodejs.org/en/
  - Yarn - https://classic.yarnpkg.com/en/docs/install/#windows-stable
- - Install expo
 
 Set up Virtualization for your particular pc (Android Studio)
  - only if given error "VT-x is disabled" or something
@@ -16,4 +15,5 @@ GitHub Desktop
  - Clone repository
 
 CMD
+ - npn install -g expo-cli (installs expo)
  - yarn add expo
