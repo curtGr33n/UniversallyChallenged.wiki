@@ -12,11 +12,9 @@ Clone Github repository onto local device using GitBash, GitHub Desktop or simil
 
 ### Step 2 ###
 Open cmd (Windows) or terminal(macOS or linux) 
-run these cmds:
-
- $ npm install -g expo-cli
-
- $ yarn add expo
+run these cmds:  
+ $ npm install -g expo-cli  
+ $ yarn add expo  
 
 ### Step 3 ###
 Open android studio  
@@ -26,10 +24,10 @@ Open an existing Emulator or create a new one.
 Run Emulator (see issues if there is an error)  
 
 ### Step 4 ###
-Open code in chosen IDE.
-Open cmd line or terminal and navigate to project directory.
-Run CMD
-$ expo start
+Open code in chosen IDE.  
+Open cmd line or terminal and navigate to project directory.  
+Run CMD:  
+$ expo start  
 
 
 ### Issues ###
