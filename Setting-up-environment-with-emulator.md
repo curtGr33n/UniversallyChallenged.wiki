@@ -6,8 +6,8 @@ Things that will need to be installed.
  - Node.js installed - https://nodejs.org/en/
  - Yarn - https://classic.yarnpkg.com/en/docs/install/#windows-stable
 
-
-
+### Steps to getting things working ###
+##Step 1 ##
 GitHub Desktop
  - Clone repository
 
