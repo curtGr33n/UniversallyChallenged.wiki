@@ -15,8 +15,7 @@ CMD
  - npn install -g expo-cli (installs expo)
  - yarn add expo
 
-*** Issues ***
-
+### Issues ###
 Set up Virtualization for your particular pc (Android Studio)
  - only if given error "VT-x is disabled" or something
  - follow instructions for your device brand
