@@ -28,6 +28,8 @@ Open code in chosen IDE.
 Open cmd line or terminal and navigate to project directory.  
 Run CMD:  
 $ expo start  
+A new webpage will be open for expo.
+Select Run on Android Emulator after Javascript packages have been installed.  
 
 
 ### Issues ###
