@@ -23,8 +23,6 @@ Select AVD Manager
 Open an existing Emulator or create a new one.  
 Run Emulator (see issues if there is an error)  
 
-Picture:
-![alt text](https://github.com/curtGr33n/UniversallyChallenged/tree/master/pics/a.png)
 ### Step 4 ###
 Open code in chosen IDE.  
 Open cmd line or terminal and navigate to project directory.  
