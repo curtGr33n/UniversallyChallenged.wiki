@@ -4,9 +4,13 @@ Things that will need to be installed.
  - An IDE of your choosing - (VSCode, Android Studio, WebStorm, IntelliJ)
  - Android or iOS emulator (Android studio AVD and SDK installed) - https://developer.android.com/studio
  - Node.js installed - https://nodejs.org/en/
+ - Yarn - https://classic.yarnpkg.com/en/docs/install/#windows-stable
  - Install expo
 
 Set up Virtualization for your particular pc
  - only if given error "VT-x is disabled" or something
  - follow instructions for your device brand
  - https://2nwiki.2n.cz/pages/viewpage.action?pageId=75202968#:~:text=Press%20F2%20key%20at%20startup,changes%20and%20Reboot%20into%20Windows.
+
+CMD
+ - yarn add expo
