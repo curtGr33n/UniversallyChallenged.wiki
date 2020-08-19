@@ -3,7 +3,7 @@ This guide will help you set up your build environment so that the project can b
 Things that will need to be installed.
  - An IDE of your choosing - (VSCode, Android Studio, WebStorm, IntelliJ)
  - Android or iOS emulator (Android studio AVD and SDK installed) - https://developer.android.com/studio
- - Node.js installed - https://nodejs.org/en/
+ - Node.js installed (12.18.3) - https://nodejs.org/en/
  - Yarn - https://classic.yarnpkg.com/en/docs/install/#windows-stable
 
 ## Steps to getting things working ##
