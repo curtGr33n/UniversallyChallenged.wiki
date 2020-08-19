@@ -7,10 +7,13 @@ Things that will need to be installed.
  - Yarn - https://classic.yarnpkg.com/en/docs/install/#windows-stable
  - Install expo
 
-Set up Virtualization for your particular pc
+Set up Virtualization for your particular pc (Android Studio)
  - only if given error "VT-x is disabled" or something
  - follow instructions for your device brand
  - https://2nwiki.2n.cz/pages/viewpage.action?pageId=75202968#:~:text=Press%20F2%20key%20at%20startup,changes%20and%20Reboot%20into%20Windows.
+
+GitHub Desktop
+ - Clone repository
 
 CMD
  - yarn add expo
