@@ -7,7 +7,7 @@ Things that will need to be installed.
  - Yarn - https://classic.yarnpkg.com/en/docs/install/#windows-stable
 
 ### Steps to getting things working ###
-##Step 1 ##
+## Step 1 ##
 
 GitHub Desktop
  - Clone repository
