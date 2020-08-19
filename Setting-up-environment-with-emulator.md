@@ -13,7 +13,9 @@ Clone Github repository onto local device using GitBash, GitHub Desktop or simil
 ### Step 2 ###
 Open cmd (Windows) or terminal(macOS or linux) 
 run these cmds:
- $ npm install -g expo-cli (installs expo)
+
+ $ npm install -g expo-cli
+
  $ yarn add expo
 
 ### Step 3 ###
