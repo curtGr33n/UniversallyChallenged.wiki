@@ -32,6 +32,7 @@ $ expo start
 A new webpage will be open for expo.
 Select Run on Android Emulator after Javascript packages have been installed.  
 
+Once app is emulated editing the project in any IDE will update the app live without needing to rerun the application. Updates will take a short time between saving and propogation to the running instance. 
 
 ### Issues ###
 #### "VT-x is disabled" ####
