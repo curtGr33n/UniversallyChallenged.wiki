@@ -20,7 +20,8 @@ run these cmds:
 Open android studio  
 On android studio splash screen (Close projects) click configure  
 Select AVD Manager  
-Open an existing Emulator or create a new one.  
+Open an existing Emulator or create a new one.
+Select system image "R Download" and click download if not downloaded yet  
 Run Emulator (see issues if there is an error)  
 
 ### Step 4 ###
