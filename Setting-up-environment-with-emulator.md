@@ -6,15 +6,29 @@ Things that will need to be installed.
  - Node.js installed - https://nodejs.org/en/
  - Yarn - https://classic.yarnpkg.com/en/docs/install/#windows-stable
 
-### Steps to getting things working ###
-## Step 1 ##
+## Steps to getting things working ##
+### Step 1 ###
+Clone Github repository onto local device using GitBash, GitHub Desktop or similar
 
-GitHub Desktop
- - Clone repository
+### Step 2 ###
+Open cmd (Windows) or terminal(macOS or linux) 
+run these cmds:
+ $ npm install -g expo-cli (installs expo)
+ $ yarn add expo
 
-CMD
- - npn install -g expo-cli (installs expo)
- - yarn add expo
+### Step 3 ###
+Open android studio
+On android studio splash screen (Close projects) click configure
+Select AVD Manager
+Open an existing Emulator or create a new one.
+Run Emulator (see issues if there is an error)
+
+### Step 4 ###
+Open code in chosen IDE.
+Open cmd line or terminal and navigate to project directory.
+Run CMD
+$ expo start
+
 
 ### Issues ###
 Set up Virtualization for your particular pc (Android Studio)
