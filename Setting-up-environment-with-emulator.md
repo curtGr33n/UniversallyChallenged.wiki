@@ -46,5 +46,6 @@ Shows initial warning as:
  - It's implying that your dependencies need to be updated. Follow the link below:
  - https://stackoverflow.com/questions/59354180/error-please-upgrade-your-dependencies-to-the-actual-version-of-core-js3  
 
-**Alternative Option**. If this doesn't work to update your dependencies then try (CMD):
+**Alternative Option**  
+If this doesn't work to update your dependencies then try (CMD):
  - $ npm install -g expo-cli --force
