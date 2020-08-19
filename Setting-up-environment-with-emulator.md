@@ -40,8 +40,10 @@ Set up Virtualization for your particular pc (Android Studio)
  - https://2nwiki.2n.cz/pages/viewpage.action?pageId=75202968#:~:text=Press%20F2%20key%20at%20startup,changes%20and%20Reboot%20into%20Windows.
 
 Running $ start expo
-Error: Cannot find module 'C:\Users\...
-Shows initial warning as:
-"npm WARN deprecated core-js@2.6.11: core-js@<3 is no longer maintained and not recommended for usage due to the number of issues. Please, upgrade your dependencies to the actual version of core-js@3."
-It's implying that your dependencies need to be updated. Follow the link below:
-https://stackoverflow.com/questions/59354180/error-please-upgrade-your-dependencies-to-the-actual-version-of-core-js3
+ - Error: Cannot find module 'C:\Users\...\somefile.js
+ - Shows initial warning as:
+ - "npm WARN deprecated core-js@2.6.11: core-js@<3 is no longer maintained and not recommended for usage due to the number of issues. Please, upgrade your dependencies to the actual version of core-js@3."
+ - It's implying that your dependencies need to be updated. Follow the link below:
+ - https://stackoverflow.com/questions/59354180/error-please-upgrade-your-dependencies-to-the-actual-version-of-core-js3
+ - Alt. If this doesn't work to update your dependencies then try:
+ - npm install -g expo-cli --force
