@@ -26,7 +26,6 @@
 						"creator":"11",
 						"role":"writer"
 						"canvas":"canvases/link to saved canvas",
-`"school":"Sheldon"`
 						"final":"finalks/final.png"
 					}
 				]
@@ -37,12 +36,12 @@
 
 	{
 	"creator" : {
-			"Iid":"1",
+			"id":"1",
 			"name":"Johann",
 			"email":"J.runescapelegend@yahoo.com",
 			"type":"student"
 			"password":"dsfsf&**tghgg",
-			"class":"3"
+			"class":"3", "school":"sheldon"
 		    }
 # Books
 {<br/>
@@ -85,5 +84,6 @@
 			"email":"",<br/>
 "password":"",<br/>
 			"type":""<br/>
+"school":""<br/>
 "class":""<br/>
 }<br/>
