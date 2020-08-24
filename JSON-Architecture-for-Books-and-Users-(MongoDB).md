@@ -1,3 +1,4 @@
+# Books
 {<br/>
 "book" : {<br/>
 	"BookId" : "0",<br/>
@@ -29,7 +30,13 @@
 				}<br/>
 			]<br/>
 				
-		}, 
-	]
-}
-	
+		}, <br/>
+	]<br/>
+}<br/>
+# Students
+		"creator" : {<br/>
+			"Id":"0",<br/>
+			"Name":"",<br/>
+			"email":"",<br/>
+			"type":"student/admin/teacher"<br/>
+		    }<br/>
