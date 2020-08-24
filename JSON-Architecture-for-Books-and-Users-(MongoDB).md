@@ -41,7 +41,8 @@
 			"email":"J.runescapelegend@yahoo.com",
 			"type":"student"
 			"password":"dsfsf&**tghgg",
-			"class":"3", "school":"sheldon"
+			"class":"3", 
+                        "school":"sheldon"
 		    }
 # Books
 {<br/>
