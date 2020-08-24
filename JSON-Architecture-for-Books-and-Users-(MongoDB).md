@@ -28,8 +28,7 @@
 					"canvas":"link to saved canvas",<br/>
 					"final":"null or png for combining"<br/>
 				}<br/>
-			]<br/>
-				
+			]<br/>			
 }, <br/>
 	]<br/>
 }<br/>
