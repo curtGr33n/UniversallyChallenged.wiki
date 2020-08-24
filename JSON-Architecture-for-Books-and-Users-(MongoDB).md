@@ -38,5 +38,6 @@
 			"id":"0",<br/>
 			"name":"",<br/>
 			"email":"",<br/>
+"password":"",<br/>
 			"type":"student/admin/teacher"<br/>
 }<br/>
