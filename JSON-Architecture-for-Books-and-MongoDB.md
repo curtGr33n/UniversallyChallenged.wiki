@@ -1,33 +1,33 @@
-{
-"book" : {
-	"BookId" : "0",
-	"BookTitle": "example",
-	"BookCoverLink": "/images/example.png",
-	"ClassId": "0",
-	"pages":[
-		{
-			"pagenum":"0",
-			"status":"active/not",
-			"creators":[
-				{
-					"creator":"studentID",
-					"role":"Background"
-					"Canvas":"link to saved canvas",
-					"Final":"null or png for combining"
-				},
-				{	
-					"creator":"studentID",
-					"role":"illustrator"
-					"Canvas":"link to saved canvas",
-					"Final":"null or png for combining"
-				},
-				{
-					"creator":"studentID",
-					"role":"writer"
-					"Canvas":"link to saved canvas",
-					"Final":"null or png for combining"
-				}
-			]
+{<br/>
+"book" : {<br/>
+	"BookId" : "0",<br/>
+	"BookTitle": "example",<br/>
+	"BookCoverLink": "/images/example.png",<br/>
+	"ClassId": "0",<br/>
+	"pages":[<br/>
+		{<br/>
+			"pagenum":"0",<br/>
+			"status":"active/not",<br/>
+			"creators":[<br/>
+				{<br/>
+					"creator":"studentID",<br/>
+					"role":"Background"<br/>
+					"Canvas":"link to saved canvas",<br/>
+					"Final":"null or png for combining"<br/>
+				},<br/>
+				{	<br/>
+					"creator":"studentID",<br/>
+					"role":"illustrator"<br/>
+					"Canvas":"link to saved canvas",<br/>
+					"Final":"null or png for combining"<br/>
+				},<br/>
+				{<br/>
+					"creator":"studentID",<br/>
+					"role":"writer"<br/>
+					"Canvas":"link to saved canvas",<br/>
+					"Final":"null or png for combining"<br/>
+				}<br/>
+			]<br/>
 				
 		}, 
 	]
