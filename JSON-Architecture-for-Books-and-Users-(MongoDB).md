@@ -1,10 +1,10 @@
 # Example
 	{
 	"book" : {
-		"BookId" : "104",
-		"BookTitle": "The Grand Adventures of Johann",
-		"BookCoverLink": "/images/example.png",
-		"ClassId": "3",
+		"bookId" : "104",
+		"bookTitle": "The Grand Adventures of Johann",
+		"bookCoverLink": "/images/example.png",
+		"classId": "3",
 		"pages":[
 			{
 				"pagenum":"1",
@@ -13,20 +13,20 @@
 					{
 						"creator":"3",
 						"role":"Background"
-						"Canvas":"canvases/link to saved canvas",
-						"Final":"finalks/final.png"
+						"canvas":"canvases/link to saved canvas",
+						"final":"finalks/final.png"
 					},
 					{
 						"creator":"45",
 						"role":"illustrator"
-						"Canvas":"canvases/link to saved canvas",
-						"Final":"finalks/final.png"
+						"canvas":"canvases/link to saved canvas",
+						"final":"finalks/final.png"
 					},
 					{
 						"creator":"11",
 						"role":"writer"
-						"Canvas":"canvases/link to saved canvas",
-						"Final":"finalks/final.png"
+						"canvas":"canvases/link to saved canvas",
+						"final":"finalks/final.png"
 					}
 				]
 				
@@ -36,8 +36,8 @@
 
 	{
 	"creator" : {
-			"Id":"1",
-			"Name":"Johann",
+			"Iid":"1",
+			"name":"Johann",
 			"email":"J.runescapelegend@yahoo.com",
 			"type":"student"
 			"password":"dsfsf&**tghgg",
