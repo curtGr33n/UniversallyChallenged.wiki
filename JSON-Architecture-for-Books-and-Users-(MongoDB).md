@@ -26,7 +26,7 @@
 						"creator":"11",
 						"role":"writer"
 						"canvas":"canvases/link to saved canvas",
-"school":"Sheldon"
+`"school":"Sheldon"`
 						"final":"finalks/final.png"
 					}
 				]
