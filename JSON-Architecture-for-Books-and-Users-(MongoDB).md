@@ -42,7 +42,7 @@
 			"type":"student"
 			"password":"dsfsf&**tghgg",
 			"class":"3", 
-                        "school":"sheldon"
+                    "school":"sheldon"
 		    }
 # Books
 {<br/>
