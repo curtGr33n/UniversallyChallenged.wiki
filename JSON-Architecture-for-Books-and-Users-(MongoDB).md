@@ -4,6 +4,7 @@
 		"bookId" : "104",
 		"bookTitle": "The Grand Adventures of Johann",
 		"bookCoverLink": "/images/example.png",
+            "school":"",
 		"classId": "3",
 		"pages":[
 			{
@@ -50,6 +51,7 @@
 	"bookId" : "",<br/>
 	"bookTitle": "",<br/>
 	"bookCoverLink": "",<br/>
+        "school":"",<br/>
 	"classId": "",<br/>
 	"pages":[<br/>
 		{<br/>
