@@ -40,4 +40,5 @@
 			"email":"",<br/>
 "password":"",<br/>
 			"type":"student/admin/teacher"<br/>
+"class":""<br/>
 }<br/>
