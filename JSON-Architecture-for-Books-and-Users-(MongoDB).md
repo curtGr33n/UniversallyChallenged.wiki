@@ -86,3 +86,46 @@
 			"password":"dsfsf&**tghgg",
 			"class":"3"
 		    }
+# Test
+{<br/>
+"book" : {<br/>
+	"bookId" : "",<br/>
+	"bookTitle": "",<br/>
+	"bookCoverLink": "",<br/>
+	"classId": "",<br/>
+	"pages":[<br/>
+		{<br/>
+			"pagenum":"",<br/>
+			"status":"",<br/>
+			"creators":[<br/>
+				{<br/>
+					"creator":"",<br/>
+					"role":"Background"<br/>
+					"canvas":"",<br/>
+					"final":""<br/>
+				},<br/>
+				{	<br/>
+					"creator":"",<br/>
+					"role":"illustrator"<br/>
+					"canvas":"link to saved canvas",<br/>
+					"final":"null or png for combining"<br/>
+				},<br/>
+				{<br/>
+					"creator":"",<br/>
+					"role":"writer"<br/>
+					"canvas":"",<br/>
+					"final":""<br/>
+				}<br/>
+			]<br/>			
+}, <br/>
+	]<br/>
+}<br/>
+# Students <br/>
+"creator" : {<br/>
+			"id":"",<br/>
+			"name":"",<br/>
+			"email":"",<br/>
+"password":"",<br/>
+			"type":""<br/>
+"class":""<br/>
+}<br/>
