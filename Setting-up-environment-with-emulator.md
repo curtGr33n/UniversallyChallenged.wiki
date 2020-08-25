@@ -20,7 +20,7 @@ run these cmds:
 Open android studio  
 On android studio splash screen (Close projects) click configure  
 Select AVD Manager  
-![AVD](pics/a.png)
+![AVD](./pics/a.png)
 Open an existing Emulator or create a new one.
 Select system image "R Download" and click download if not downloaded yet  
 Run Emulator (see issues if there is an error)  
