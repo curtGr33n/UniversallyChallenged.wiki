@@ -42,7 +42,7 @@
 			"email":"J.runescapelegend@yahoo.com",
 			"type":"student"
 			"password":"dsfsf&**tghgg",
-			"class":"3", 
+			"classId":"3", 
                     "school":"sheldon"
 		    }
 # Books
