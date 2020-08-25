@@ -12,19 +12,19 @@
 				"status":"active",
 				"creators":[
 					{
-						"creator":"3",
+						"studentId":"3",
 						"role":"Background"
 						"canvas":"canvases/link to saved canvas",
 						"final":"finalks/final.png"
 					},
 					{
-						"creator":"45",
+						"studentId":"45",
 						"role":"illustrator"
 						"canvas":"canvases/link to saved canvas",
 						"final":"finalks/final.png"
 					},
 					{
-						"creator":"11",
+						"studentId":"11",
 						"role":"writer"
 						"canvas":"canvases/link to saved canvas",
 						"final":"finalks/final.png"
