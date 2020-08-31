@@ -10,6 +10,6 @@ Put the images that are needed for the wiki in this images file and push the com
   
   
 Now the images are in the images directory they can be linked within a wiki page by using the markdown formatter
-[[images/'imageName.png']].  
+'['images/'imageName.png'']'.  
 
 Now sit back and marvel in the awesomness that is images in github wikis
