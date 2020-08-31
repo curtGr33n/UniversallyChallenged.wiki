@@ -9,7 +9,7 @@
 		"pages":[
 			{
 				"pagenum": 1,
-				"status":"active",
+				"active":"active",
 				"creators":[
 					{
 						"studentId": 3,
@@ -56,7 +56,7 @@
 	"pages":[<br/>
 		{<br/>
 			"pagenum":,<br/>
-			"status":"",<br/>
+			"active":"",<br/>
 			"creators":[<br/>
 				{<br/>
 					"studentId":,<br/>
