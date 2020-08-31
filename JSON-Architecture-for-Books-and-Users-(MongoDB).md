@@ -1,30 +1,30 @@
 # Example
 	{
 	"book" : {
-		"bookId" : "104",
+		"bookId" : 104,
 		"bookTitle": "The Grand Adventures of Johann",
 		"bookCoverLink": "/images/example.png",
             "school":"",
-		"classId": "3",
+		"classId": 3,
 		"pages":[
 			{
-				"pagenum":"1",
+				"pagenum": 1,
 				"status":"active",
 				"creators":[
 					{
-						"studentId":"3",
+						"studentId": 3,
 						"role":"Background"
 						"canvas":"canvases/link to saved canvas",
 						"final":"finalks/final.png"
 					},
 					{
-						"studentId":"45",
+						"studentId": 45,
 						"role":"illustrator"
 						"canvas":"canvases/link to saved canvas",
 						"final":"finalks/final.png"
 					},
 					{
-						"studentId":"11",
+						"studentId": 11,
 						"role":"writer"
 						"canvas":"canvases/link to saved canvas",
 						"final":"finalks/final.png"
@@ -37,41 +37,41 @@
 
 	{
 	"creator" : {
-			"id":"1",
+			"id": 1,
 			"name":"Johann",
 			"email":"J.runescapelegend@yahoo.com",
 			"type":"student"
 			"password":"dsfsf&**tghgg",
-			"classId":"3", 
+			"classId": 3, 
                     "school":"sheldon"
 		    }
 # Books
 {<br/>
 "book" : {<br/>
-	"bookId" : "",<br/>
+	"bookId" : ,<br/>
 	"bookTitle": "",<br/>
 	"bookCoverLink": "",<br/>
         "school":"",<br/>
-	"classId": "",<br/>
+	"classId": ,<br/>
 	"pages":[<br/>
 		{<br/>
-			"pagenum":"",<br/>
+			"pagenum":,<br/>
 			"status":"",<br/>
 			"creators":[<br/>
 				{<br/>
-					"creator":"",<br/>
+					"studentId":,<br/>
 					"role":"Background"<br/>
 					"canvas":"",<br/>
 					"final":""<br/>
 				},<br/>
 				{	<br/>
-					"creator":"",<br/>
+					"studentId":,<br/>
 					"role":"illustrator"<br/>
 					"canvas":"link to saved canvas",<br/>
 					"final":"null or png for combining"<br/>
 				},<br/>
 				{<br/>
-					"creator":"",<br/>
+					"studentId":,<br/>
 					"role":"writer"<br/>
 					"canvas":"",<br/>
 					"final":""<br/>
@@ -82,7 +82,7 @@
 }<br/>
 # Students <br/>
 "creator" : {<br/>
-			"id":"",<br/>
+			"id":,<br/>
 			"name":"",<br/>
 			"email":"",<br/>
 "password":"",<br/>
