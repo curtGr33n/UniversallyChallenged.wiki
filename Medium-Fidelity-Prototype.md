@@ -1,5 +1,6 @@
 # Medium Fidelity Prototype
-
+## Navigational Flow
+![](https://github.com/ashleighrae/Design-Photos/blob/master/Flow.png)
 
 ## How to Access Medium Fidelity Prototype
 1. Download Figma Mirror in your devices 'App Store'.
