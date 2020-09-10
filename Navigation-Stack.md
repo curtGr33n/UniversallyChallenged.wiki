@@ -1,3 +1,3 @@
 # Navigation Stack
 A basic version of the navigation stack
-[images/Navigation Stack.png]
+[[images/Navigation Stack.png]]
