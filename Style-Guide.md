@@ -1,3 +1,5 @@
+![](https://github.com/ashleighrae/Design-Photos/blob/master/logo.png)
+
 ## Colour Palette
 ![](https://github.com/ashleighrae/Design-Photos/blob/master/colour.png)
 
