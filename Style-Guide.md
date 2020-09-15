@@ -17,7 +17,7 @@
 
 **Logo Font:** Mortise (Adobe Font)
 
-## Page Orientation:
+## Page Orientation
 
 **Landscape** provides an ideal layout for a canvas/book style application. 
 
