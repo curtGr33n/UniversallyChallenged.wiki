@@ -1,3 +1,32 @@
+# Running with React-Native run-android #
+## Steps before running the command ##
+### Setup Android SDK ###
+Install Android SDK (if you haven't yet)
+- Go to AndroidStudio -> Configure -> SDK Manager
+- Tick Android 10.0+ (R). This will trigger an install.
+- After the install, copy the "Android SDK Location:"
+
+### Add ANDROID_SDK_ROOT to Environment Variables ###
+NOTE: If running on a mac I think this link will help  
+https://apple.stackexchange.com/questions/106778/how-do-i-set-environment-variables-on-os-x  
+- If you skipped the previous step, you'll need the location of the android sdk (found above)
+- Right click your computer (This PC on mine) in File Explorer and select properties
+- Select "Advanced system settings" on the left
+- Select "Environment Variables..."
+- In System variables select new...
+- Set variable name to "ANDROID_SDK_ROOT"
+- Set Variable value to the location of the android sdk (copied from before)
+- Select OK then Ok out of everything
+- Restart webstorm
+
+## Running Project on Emulator ##
+- Open the emulator
+- Ensure you are running commands from the project directory
+- In your terminal run: yarn (to ensure dependencies are up-to-date)
+- Then run: react-native run-android 
+- This will take 5-10min
+
+# Running with Expo #
 This guide will help you set up your build environment so that the project can be viewed in an emulator.
 
 Things that will need to be installed.
