@@ -25,6 +25,8 @@ https://apple.stackexchange.com/questions/106778/how-do-i-set-environment-variab
 - In your terminal run: yarn (to ensure dependencies are up-to-date)
 - Then run: react-native run-android 
 - This will take 5-10min
+- When it's completed, the application should start, starting with some configuring then finally opening the application
+- After, the app will be accessible from the emulator as an icon (like installing a new app)
 
 # Running with Expo #
 This guide will help you set up your build environment so that the project can be viewed in an emulator.
