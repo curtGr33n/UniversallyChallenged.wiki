@@ -67,7 +67,7 @@ https://apple.stackexchange.com/questions/106778/how-do-i-set-environment-variab
 - Right click your computer (This PC on mine) in File Explorer and select properties
 - Select "Advanced system settings" on the left
 - Select "Environment Variables..."
-- In System variables select new...
+- In Uservariables select new...
 - Set variable name to "ANDROID_SDK_ROOT"
 - Set Variable value to the location of the android sdk (copied from before)
 - Select OK then Ok out of everything
