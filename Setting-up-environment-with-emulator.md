@@ -57,7 +57,7 @@ If this doesn't work to update your dependencies then try (CMD):
 ### Setup Android SDK ###
 Install Android SDK (if you haven't yet)
 - Go to AndroidStudio -> Configure -> SDK Manager
-- Tick Android 10.0+ (R). This will trigger an install.
+- Tick Android 10.0+ (R) and click "Ok".
 - After the install, copy the "Android SDK Location:"
 
 ### Add ANDROID_SDK_ROOT to Environment Variables ###
