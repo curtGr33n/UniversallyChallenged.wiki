@@ -99,7 +99,7 @@ Params:
 * email
 * password
 
-Returns: a string if they user has logged in with if they are a student or a teacher, otherwise nothing happens
+Returns: a string if the user has logged in with if they are a student or a teacher, otherwise nothing happens
 
 ***
 
