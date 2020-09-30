@@ -229,7 +229,7 @@ Once you ssh into our UQ hosted machine,
 * to bring a job to the foreground of your terminal type `fg jobnum` , the only job we would have is the server so itl always be 1
 * to enter mongo shell type `mongo` anywhere
 * our two databases in mongo are called `login` and `books`, to enter them type `use login` or `use books`
-* to our table in login is called `details` and our table in `books` is called `book`
+* to our table in `login` is called `details` and our table in `books` is called `book`
 * to see the data type `db.table.find().pretty()` where `table` is the table inside the database you are `use`ing
 * You can enter databases that dont exist and also tables that dont exist so make sure you have gone to the right place
 * if you want to find a specific thing type db.table.find({key:value})
