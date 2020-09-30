@@ -49,6 +49,7 @@ The fetch function can be set to do GET or POST requests, currently all of our s
 Anyway for what you probably actually want to know, here is the collection of all the URLs you can query with a description of what they do and what parameters you need to give them. Some bonuses at the end if you need to check things.
 
 The formatting is as follows, 
+
 Function name
 
 Url
