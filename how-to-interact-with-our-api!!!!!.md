@@ -60,7 +60,7 @@ Returns
 Brief description if its not self explanatory
 
 Insert the urls below into the fetch request code above to call it from the app. You copy paste the url and write the params after it FOR EXAMPLE, if I want to call register which requires the params name, email, password, type, school and classnum I would type this, 
-`http://deco3801-universally-challenged.uqcloud.net/registername=johann&email=johann@gmail.com&password=superscret!!!&type=student&school=uq&classnum=22`
+`http://deco3801-universally-challenged.uqcloud.net/register?name=johann&email=johann@gmail.com&password=superscret!!!&type=student&school=uq&classnum=22`
 
 ***
 
