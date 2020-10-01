@@ -84,7 +84,7 @@ Params:
 * password
 * type - if they are a student or a teacher
 * school
-* classnum
+* classnum - this is an array, if you want to add more classes to one user add them with commas eg classnum=1,2,3,4
 
 Returns: a string saying the registration completed
 
