@@ -224,7 +224,7 @@ Everything below this is unnecessary but useful if you are playing with it or wr
 Once you ssh into our UQ hosted machine,
 * nodejs is located at `/var/www/nodejs`
 * to start the server type `node app.js`
-* if you want to start the server as a background job to continue using your terminal window, type `node app.js &`
+* if you want to start the server as a background job to continue using your terminal window, type `forever start app.js &`
 * to check if there are any background jobs type `jobs`
 * to bring a job to the foreground of your terminal type `fg jobnum` , the only job we would have is the server so itl always be 1
 * to enter mongo shell type `mongo` anywhere
