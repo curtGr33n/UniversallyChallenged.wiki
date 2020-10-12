@@ -222,6 +222,8 @@ Ok thats all of the URLs you can call, if you arent receiving the data back from
 
 Everything below this is unnecessary but useful if you are playing with it or writing something yourself.
 
+Before accessing the UQ hosted machine, you'll need to be accessing the UQ VPN. Follow the instructions on "How to connect" from this [link](https://my.uq.edu.au/information-and-services/information-technology/working-remotely/vpn-virtual-private-network?fbclid=IwAR3W4lqwWiyDtcbrAe8EDuuYJxC9A86JlmxwG7Pm1AsCLt33AqBHSlI7PTg). Once using UQ's VPN, ssh into s0000000@deco3801-universally-challenged.zones.eait.uq.edu.au adding your student number at the front.
+
 Once you ssh into our UQ hosted machine,
 * nodejs is located at `/var/www/nodejs`
 * to start the server type `node app.js`
