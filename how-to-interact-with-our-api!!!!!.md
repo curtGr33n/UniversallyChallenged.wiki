@@ -138,7 +138,7 @@ Params:
 * sID
 * role
 
-Returns: nothing
+Returns: nothing  
 This adds a creator to a page
 
 ***
