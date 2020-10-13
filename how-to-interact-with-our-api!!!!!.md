@@ -223,7 +223,7 @@ Returns: all of the books
 Params:
 * classId
 
-Returns: all the users that are in that class
+Returns: all the users that are in that class, format is an array of arrays where [0] is student ID and [1] is student name
 
 ***
 
