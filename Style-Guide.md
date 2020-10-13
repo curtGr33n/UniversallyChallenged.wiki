@@ -1,5 +1,7 @@
-## Logo V2.0
+## Logo Version 2.0
+
 From our own research, we discovered that our logo was much too similar to another company's logo. Hence we decided to change it to the following:
+
 ![](https://github.com/ashleighrae/Design-Photos/blob/master/logo.png)
 
 ## Colour Palette
