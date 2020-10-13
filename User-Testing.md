@@ -24,21 +24,21 @@ We watched the users navigate through these tasks, observing any facial expressi
 
 ## Questionnaire (Ask)
 As well as observing users complete tasks, we also allowed users to freely explore our medium-fidelity prototype. Following this, they were asked to respond to a series of questions on the prototype itself. Their responses can be seen below.
-![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture6.png)
-
-![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture7.png)
-
-![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture8.png)
-
-![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture9.png)
-
-![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture10.png)
-
-![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture11.png)
+![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture13.png)
 
 ![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture12.png)
 
-![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture13.png)
+![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture11.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture10.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture9.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture8.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture7.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture6.png)
 
 ## Future Improvements
 Based on the received feedback from the medium-fidelity prototype user testing, our team has concluded that in the development of our MVP and a fully-functioning high-fidelity prototype, we will need to:
