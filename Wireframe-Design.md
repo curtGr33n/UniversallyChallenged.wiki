@@ -35,9 +35,6 @@ The new proposed designs can be seen below.
 Upon discussing the initial wireframes created for this application, it was decided that these would need to be edited. 
 The edited wireframes can be seen below, and include a Notification Pop-Up, Dropdown Selection in Library, and an Achievements Pop-Up.
 
-## Achievements Pop-Up 1.0
-![](https://github.com/ashleighrae/Design-Photos/blob/master/achievements.png)
-
 ## Notification Pop-Up 1.0
 ![](https://github.com/ashleighrae/Design-Photos/blob/master/notification.png)
 
