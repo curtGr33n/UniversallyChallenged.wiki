@@ -217,12 +217,22 @@ Returns: all of the books
 
 ***
 
+**getClassStudents**
+`https://deco3801-universally-challenged.uqcloud.net/getClassStudents`
+
+Params:
+* classId
+
+Returns: all the users that are in that class
+
+***
+
 Ok thats all of the URLs you can call, if you arent receiving the data back from the function you call and you think you should be tell me (Johann!!!!!!!!) and ill go and fix that because I think I missed a few actually sending the data back, its a 2 min job they all do the right thing internally its just that for testing we werent sending it back because we werent up to that yet.
 
 
 Everything below this is unnecessary but useful if you are playing with it or writing something yourself.
 
-Before accessing the UQ hosted machine, you'll need to be accessing the UQ VPN. Follow the instructions on "How to connect" from this [link](https://my.uq.edu.au/information-and-services/information-technology/working-remotely/vpn-virtual-private-network?fbclid=IwAR3W4lqwWiyDtcbrAe8EDuuYJxC9A86JlmxwG7Pm1AsCLt33AqBHSlI7PTg). Once using UQ's VPN, ssh into s0000000@deco3801-universally-challenged.zones.eait.uq.edu.au adding your student number at the front.
+Before accessing the UQ hosted machine, you'll need to be on the UQ network. Follow the instructions on "How to connect" from this [link](https://my.uq.edu.au/information-and-services/information-technology/working-remotely/vpn-virtual-private-network?fbclid=IwAR3W4lqwWiyDtcbrAe8EDuuYJxC9A86JlmxwG7Pm1AsCLt33AqBHSlI7PTg). Once using UQ's VPN, ssh into s0000000@deco3801-universally-challenged.zones.eait.uq.edu.au adding your student number at the front.
 
 Once you ssh into our UQ hosted machine,
 * nodejs is located at `/var/www/nodejs`
