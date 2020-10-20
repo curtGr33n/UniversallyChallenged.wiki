@@ -200,8 +200,9 @@ Used to get all the pages of a book
 
 Params:
 * classId
+* school
 
-Returns: all the books that class has their ID on
+Returns: all the books that class has their ID on at that school
 
 Used to get all books from a class if we need to filter by that
 
@@ -226,6 +227,63 @@ Params:
 Returns: all the users that are in that class, format is an array of arrays where [0] is student ID and [1] is student name
 
 ***
+
+**addImageToCreator** THIS IS A POST REQUEST!!!!!
+`https://deco3801-universally-challenged.uqcloud.net/addImageToCreator`
+
+Params:
+* bookId
+* pageId
+* studentId
+* image
+
+Returns: nothing I think it just adds the base 64 img string to db
+
+***
+
+**getRole**
+`https://deco3801-universally-challenged.uqcloud.net/getRole`
+
+Params:
+* bookId
+* pageId
+* studentId
+
+Returns: students role
+
+***
+
+**getSchools** 
+`https://deco3801-universally-challenged.uqcloud.net/getSchools`
+
+Params:
+* none
+
+Returns: all the schools
+
+***
+
+**deleteBook** 
+`https://deco3801-universally-challenged.uqcloud.net/deleteBook`
+
+Params:
+* bookId
+Returns: deletes the book and tells u its gone but its just a console log
+
+***
+
+**getName** 
+`https://deco3801-universally-challenged.uqcloud.net/getName`
+
+Params:
+* sId
+
+Returns: the student name if you only have the persons student id
+
+***
+
+
+
 
 Ok thats all of the URLs you can call, if you arent receiving the data back from the function you call and you think you should be tell me (Johann!!!!!!!!) and ill go and fix that because I think I missed a few actually sending the data back, its a 2 min job they all do the right thing internally its just that for testing we werent sending it back because we werent up to that yet.
 
