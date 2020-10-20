@@ -10,10 +10,11 @@
 			{
 				"pagenum": 1,
 				"active":"active",
+                                "final":"combined.png",
 				"creators":[
 					{
 						"studentId": 3,
-						"role":"Background"
+						"role":"background"
 						"canvas":"canvases/link to saved canvas",
 						"final":"finalks/final.png"
 					},
