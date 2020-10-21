@@ -10,25 +10,22 @@
 			{
 				"pagenum": 1,
 				"active":"active",
-                                "finalImage":"combined.png",
+                            "finalImage":"combined base64",
 				"creators":[
 					{
 						"studentId": 3,
 						"role":"background"
-						"canvas":"canvases/link to saved canvas",
-						"finalImage":"finalks/final.png"
+						"canvas":"base64 image",
 					},
 					{
 						"studentId": 45,
 						"role":"illustrator"
-						"canvas":"canvases/link to saved canvas",
-						"finalImage":"finalks/final.png"
+						"canvas":"base64 image",
 					},
 					{
 						"studentId": 11,
 						"role":"writer"
-						"canvas":"canvases/link to saved canvas",
-						"finalImage":"finalks/final.png"
+						"canvas":"base64 image",
 					}
 				]
 				
