@@ -282,6 +282,28 @@ Returns: the student name if you only have the persons student id
 
 ***
 
+**deleteCreator** 
+`https://deco3801-universally-challenged.uqcloud.net/deleteCreator`
+
+Params:
+* studentId
+* bookId
+* pageId
+
+Returns: a string that says its done or that the creator was never there, either way it doesnt exist
+
+***
+
+**getMyBooks** 
+`https://deco3801-universally-challenged.uqcloud.net/getMyBooks`
+
+Params:
+* studentId
+
+Returns: all of the books this student has contributed to
+
+***
+
 
 
 
