@@ -67,4 +67,8 @@ High-fidelity prototype testing plan for team Universally Challenged. Users are 
 1. Return home.
 
 ## Observations (Watch)
-We watched the users navigate through these tasks, observing any facial expressions and body language through this. We also watched the speed of the user undergoing their tasks, and any second-guessing that is observable, stopping and starting, or if their presence seems to be questioning what to do next. The observations from these tasks can be seen below.
+We watched the users navigate through these tasks, observing any facial expressions and body language through this. We also watched the speed of the user undergoing their tasks, and any second-guessing that is observable, stopping and starting, or if their presence seems to be questioning what to do next. An observation from these tasks can be seen below (only the first user had any noticeable issues/slower speed than other users).
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/UT1.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/UT2.png)
