@@ -1,6 +1,6 @@
 # Medium-Fidelity Prototype User Testing
 
-Medium-fidelity prototype testing plan for team Universally Challenged. Users are presented with pages representing the application on Figma with interactive elements. This is a cheap and quick way to test key user interactions within the site and receive feedback on said elements. The following tasks below are given to the user to perform and then judged against their style and difficulty along with open-ended questions for abstract feedback and possible improvements to each task.
+Medium-fidelity prototype testing plan for team Universally Challenged. Users are presented with pages representing the application on Figma with interactive elements. This is a cheap and quick way to test key user interactions within the app and receive feedback on said elements. The following tasks below are given to the user to perform and then judged against their style and difficulty along with open-ended and close-ended questions for abstract feedback and possible improvements to the prototype.
 1. Draw the background image for the first page of the book.
 1. View your ‘first book’ achievement.
 1. Watch the video tutorial.
@@ -10,7 +10,7 @@ Medium-fidelity prototype testing plan for team Universally Challenged. Users ar
 1. Return home.
 
 ## Observations (Watch)
-We watched the users navigate through these tasks, observing any facial expressions and body language through this. Will watch the speed of the user undergoing this task, and any second-guessing that is observable. Stopping and starting, or if their presence seems to be questioning what to do next. The observations from these tasks can be seen below.
+We watched the users navigate through these tasks, observing any facial expressions and body language through this. We also watched the speed of the user undergoing their tasks, and any second-guessing that is observable, stopping and starting, or if their presence seems to be questioning what to do next. The observations from these tasks can be seen below.
 ### User 1
 ![](https://github.com/ashleighrae/Design-Photos/blob/master/Picture1.png)
 ### User 2
@@ -45,3 +45,26 @@ Based on the received feedback from the medium-fidelity prototype user testing, 
 * Include more imagery and less text on pages,
 * Have bigger font sizing, and
 * Create a loading interface page/splash page.
+
+# High-Fidelity Prototype User Testing
+
+High-fidelity prototype testing plan for team Universally Challenged. Users are presented with a fully-functioning application. The following tasks below are given to the user to perform and then judged against their style and difficulty along with open-ended and close-ended questions for abstract feedback and possible improvements to the prototype.
+
+### Teacher Control Tasks
+1. Create an account.
+1. Sign in.
+1. Navigate to the teacher controls.
+1. Add a book to your class library.
+1. Edit the book that you have created and assign student roles.
+1. Return home.
+
+### Student Control Tasks
+1. Sign in.
+1. Go to your library.
+1. View any book in any class library.
+1. Draw something on the first page of the book.
+1. Erase your drawing.
+1. Return home.
+
+## Observations (Watch)
+We watched the users navigate through these tasks, observing any facial expressions and body language through this. We also watched the speed of the user undergoing their tasks, and any second-guessing that is observable, stopping and starting, or if their presence seems to be questioning what to do next. The observations from these tasks can be seen below.
