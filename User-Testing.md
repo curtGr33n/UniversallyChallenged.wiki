@@ -72,3 +72,30 @@ We watched the users navigate through these tasks, observing any facial expressi
 ![](https://github.com/ashleighrae/Design-Photos/blob/master/UT1.png)
 
 ![](https://github.com/ashleighrae/Design-Photos/blob/master/UT2.png)
+
+## Questionnaire (Ask)
+As well as observing users complete tasks, we also allowed users to freely explore our high-fidelity prototype. Following this, they were asked to respond to a series of questions on the prototype itself. Their responses can be seen below.
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/UT3.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/UT4.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/UT5.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/UT6.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/UT7.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/UT8.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/UT9.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/UT10.png)
+
+![](https://github.com/ashleighrae/Design-Photos/blob/master/UT11.png)
+
+## Future Improvements
+Based on the received feedback from the high-fidelity prototype user testing, our team has concluded that in the development of our MVP, we will need to:
+* Reduce scrolling by making elements horizontally positioned on-screen (rows),
+* Move edit buttons next to submitted text to reduce clutter, and
+* Double check that all buttons are fully-functioning/redirecting users to correct screens.
