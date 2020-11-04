@@ -10,12 +10,6 @@ The new proposed designs can be seen below.
 ## Login Page 1.0
 ![](https://github.com/ashleighrae/Design-Photos/blob/master/login.png)
 
-## Home Page 1.0
-![](https://github.com/ashleighrae/Design-Photos/blob/master/home.png)
-
-## Library 1.0
-![](https://github.com/ashleighrae/Design-Photos/blob/master/library.png)
-
 ## Tutorial 1.0
 ![](https://github.com/ashleighrae/Design-Photos/blob/master/tutorial.png)
 
