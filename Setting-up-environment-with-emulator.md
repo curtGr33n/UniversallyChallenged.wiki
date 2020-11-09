@@ -1,3 +1,6 @@
+### Note: ###  
+It is possible to run React-native with either Expo or react-native run-android. Difficulties were found when trying to run third-party API's with expo thus resulting in the team choosing to run the application run-android.  
+
 # Running with Expo #
 This guide will help you set up your build environment so that the project can be viewed in an emulator.
 
